@@ -22,39 +22,55 @@ A free Claude Code skill for making cartoon Shorts with nothing but code: flat-l
 
 You need:
 
-- A Mac or Windows computer. It works on both. On Windows we've tested the setup, the stage, the characters, a short clip and the checks.
-- The Claude app and a paid plan that includes Claude Code.
-- Git, which is free. The app uses it to fetch the skill.
-  - **Mac:** open Terminal, type `git --version` and press Return. If it's missing, your Mac offers to install it.
-  - **Windows:** get it from [git-scm.com](https://git-scm.com/downloads/win) and keep the options it suggests.
-  - Then quit and reopen the Claude app.
+- A Mac or Windows computer.
+- The Claude app, with a paid plan that includes Claude Code.
+- [Git](https://git-scm.com/downloads), which is free. You install it once and never have to learn it.
 
-1. In the Claude app, open the **Code** tab, click **+** next to the box where you type, and choose **Add plugins**.
-2. Click **Add** and choose **Add marketplace**. If it asks where from, choose **Add from a repository**. Paste this address and click **Sync** (the app will remind you to add only marketplaces you trust):
+The steps:
+
+1. In the Claude app, open **Code** and click **+** → **Add plugins**.
+2. Click **Add** → **Add marketplace**, paste this and click **Sync**:
 
    ```
    https://github.com/cartoon-stage/cartoon-stage-shorts
    ```
 
-3. Pick **cartoon-stage-shorts** from the list and click **Install**. If it asks where, choose **Install for me**.
-4. Start a new session. Under the box where you type, pick the first option in the **Local** group, then **Open folder…** and an empty folder on your computer. Paste the first prompt, with your story in the brackets. For [folder], just write "this folder":
+3. On **cartoon-stage-shorts**, click **Install**.
+4. Start a new session in an empty folder and paste this with your story. For [folder], just write "this folder":
 
    ```
    Use the cartoon-stage-shorts skill. Copy its starter into [folder], set it up and show me the empty stage. My story is: [who, where, what goes wrong, how it ends].
    ```
 
-5. When you see an empty room with one lamp, move on to **[the other prompts](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.md)**.
+5. See an empty room with one lamp? It works. Move on to **[the other prompts](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.md)**.
 
-Claude first checks if anything is missing (Node.js, Python or FFmpeg, all free), tells you, and asks before installing anything.
+If a free program is missing (Node.js, Python or FFmpeg), Claude tells you and asks before installing it.
 
-**Don't see those buttons?** They change a little from one version to the next. If clicking + shows **Plugins**, open it and look for **Browse plugins** or **Manage plugins**. The last button may say **Add** instead of Install.
+<details>
+<summary><b>Stuck? Open this</b></summary>
 
-**Using the terminal?** Type these two lines inside Claude Code instead of steps 1, 2 and 3:
+**I don't know if I have Git.**
+
+- **Mac:** open Terminal, type `git --version` and press Return. If it's missing, your Mac offers to install it.
+- **Windows:** get it from [git-scm.com](https://git-scm.com/downloads/win) and keep the options it suggests.
+- Then quit and reopen the Claude app.
+
+**I don't see those buttons.** They change a little from one version to the next. If clicking + shows **Plugins**, open it and look for **Browse plugins** or **Manage plugins**. The last button may say **Add** instead of Install.
+
+**It asks me something.** Where from: **Add from a repository**. Where to install it: **Install for me**. It will also remind you to add only marketplaces you trust.
+
+**I can't find how to open the folder.** In the new session, under the box where you type, pick the first option in the **Local** group, then **Open folder…** and an empty folder.
+
+**I use the terminal.** Type these two lines inside Claude Code instead of steps 1, 2 and 3:
 
 ```
 /plugin marketplace add https://github.com/cartoon-stage/cartoon-stage-shorts
 /plugin install cartoon-stage-shorts@cartoon-stage
 ```
+
+**What was tested on Windows?** The setup, the stage, the characters, a short clip and the checks.
+
+</details>
 
 ## The workflow
 
