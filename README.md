@@ -1,0 +1,82 @@
+# Cartoon Stage Shorts
+
+A free Claude Code skill for making cartoon Shorts with nothing but code: flat-looking characters in a lit 3D world. No drawing software. No video generator.
+
+### [START HERE: install it and paste the first prompt](#install)
+
+## What you get
+
+- **Every prompt from the video** in one file, ready to copy and paste.
+- **An empty stage** that already works: a room with one lamp. The code that draws the ink outline and paints wood, stone and metal is ready too.
+- **A base puppet, already built:** jointed, gray, no clothes, and a plain face. Later, you swap it for your own.
+- **The rules** on one page, and a list of 19 questions every shot has to answer.
+- **Six ready-made tests**: collisions, camera, movement, frozen characters, ground color, and a side-by-side with your reference.
+- **Three blank sheets**: the table for your Short, the gestures, and your notes.
+
+## Choose the look
+
+- **You have Shorts you like:** save them in a folder. Step 1 measures them. Make sure they have the look you're after, and that they're not just your own old Shorts.
+- **You don't have any:** in prompt 1, swap the first three sentences for this one: "I have no reference shorts: use the numbers in reference/STYLE_NUMBERS.md."
+
+## Install
+
+You need:
+
+- A Mac or Windows computer. It works on both. On Windows we've tested the setup, the stage, the characters, a short clip and the checks.
+- The Claude app and a paid plan that includes Claude Code.
+- Git, which is free. The app uses it to fetch the skill.
+  - **Mac:** open Terminal, type `git --version` and press Return. If it's missing, your Mac offers to install it.
+  - **Windows:** get it from [git-scm.com](https://git-scm.com/downloads/win) and keep the options it suggests.
+  - Then quit and reopen the Claude app.
+
+1. In the Claude app, open the **Code** tab, click **+** next to the box where you type, and choose **Add plugins**.
+2. Click **Add** and choose **Add marketplace**. If it asks where from, choose **Add from a repository**. Paste this address and click **Sync** (the app will remind you to add only marketplaces you trust):
+
+   ```
+   https://github.com/cartoon-stage/cartoon-stage-shorts
+   ```
+
+3. Pick **cartoon-stage-shorts** from the list and click **Install**. If it asks where, choose **Install for me**.
+4. Start a new session. Under the box where you type, pick the first option in the **Local** group, then **Open folder…** and an empty folder on your computer. Paste the first prompt, with your story in the brackets. For [folder], just write "this folder":
+
+   ```
+   Use the cartoon-stage-shorts skill. Copy its starter into [folder], set it up and show me the empty stage. My story is: [who, where, what goes wrong, how it ends].
+   ```
+
+5. When you see an empty room with one lamp, move on to **[the other prompts](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.md)**.
+
+Claude first checks if anything is missing (Node.js, Python or FFmpeg, all free), tells you, and asks before installing anything.
+
+**Don't see those buttons?** They change a little from one version to the next. If clicking + shows **Plugins**, open it and look for **Browse plugins** or **Manage plugins**. The last button may say **Add** instead of Install.
+
+**Using the terminal?** Type these two lines inside Claude Code instead of steps 1, 2 and 3:
+
+```
+/plugin marketplace add https://github.com/cartoon-stage/cartoon-stage-shorts
+/plugin install cartoon-stage-shorts@cartoon-stage
+```
+
+## The workflow
+
+| Step | What you do | What you see at the end |
+|---|---|---|
+| 1 | Measure, and make one table | Your whole Short in one table |
+| 2 | Build the world | Four stills: shapes, clay, paint and light |
+| 3 | Make the characters | Two characters you can tell apart by their shape |
+| 4 | One builds, another reviews | The first version next to the last one |
+| 5 | Every note becomes a test | The test fails on the old version and passes on the new one |
+
+Then come the sound and the full render. Don't paste the next prompt until you're happy with the picture.
+
+## Read this before you start
+
+- It's not a magic button. Every shot takes several rounds, and you look at each one.
+- It has no voice, music, sound effects or finished characters.
+- The base puppet isn't a flat cutout like the miners in the video: it has a little volume, and its outline always faces the camera.
+- Everything renders on your own computer. Not on a phone.
+- Claude Code is paid. The skill is free. The parts it downloads are free for individuals and small companies.
+- It doesn't promise views or money.
+- Learn how the Shorts you measure are made. Don't copy their characters, lines or scenes.
+- Some names inside the code are in Spanish. You never have to touch them: just ask Claude.
+
+MIT license, built on another author's open-source project: [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) and [CREDITS.md](CREDITS.md).

@@ -1,0 +1,8 @@
+node_modules/
+.venv/
+out/
+.remotion/
+*.mp4
+__pycache__/
+still_frame_ref.json
+.DS_Store

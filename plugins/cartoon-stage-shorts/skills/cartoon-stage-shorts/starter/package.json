@@ -1,0 +1,33 @@
+{
+  "name": "cartoon-stage-starter",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "frame": "remotion still src/index.ts Stage out/frame.png",
+    "clip": "remotion render src/index.ts Stage out/clip.mp4",
+    "preview": "remotion render src/index.ts Stage out/preview.mp4 --scale=0.5",
+    "looks": "remotion render src/index.ts Looks out/looks --sequence --image-format=png --scale=0.5",
+    "strip": "remotion render src/index.ts Stage out/strip --sequence --image-format=jpeg --scale=0.5",
+    "lineup": "remotion still src/index.ts Lineup out/lineup.png",
+    "types": "tsc --noEmit",
+    "collisions": "tsc --module commonjs --moduleResolution node --outDir out/build && node out/build/checks/collisions.js",
+    "camera": "tsc --module commonjs --moduleResolution node --outDir out/build && node out/build/checks/camera.js",
+    "checks": "npm run -s collisions && npm run -s camera && npm run -s acting",
+    "acting": "tsc --module commonjs --moduleResolution node --outDir out/build && node out/build/checks/acting.js"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.17.10",
+    "@remotion/cli": "4.0.539",
+    "@remotion/three": "4.0.539",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.539",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/three": "0.169.0",
+    "typescript": "5.6.3"
+  }
+}

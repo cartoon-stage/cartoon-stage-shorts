@@ -1,0 +1,12 @@
+{
+  "name": "cartoon-stage",
+  "description": "A free skill for making cartoon Shorts with code.",
+  "owner": { "name": "Cartoon Stage" },
+  "plugins": [
+    {
+      "name": "cartoon-stage-shorts",
+      "source": "./plugins/cartoon-stage-shorts",
+      "description": "Vertical cartoon Shorts made with code: flat-looking characters with an ink outline in a lit 3D world. Five steps, ready-to-paste prompts, tests, and an empty stage that already works. Remotion + three.js."
+    }
+  ]
+}

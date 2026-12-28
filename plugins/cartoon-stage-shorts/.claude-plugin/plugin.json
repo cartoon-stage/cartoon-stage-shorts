@@ -1,0 +1,7 @@
+{
+  "name": "cartoon-stage-shorts",
+  "version": "1.0.0",
+  "description": "Vertical cartoon Shorts made with code: flat-looking characters with an ink outline in a lit 3D world. Five steps, ready-to-paste prompts, tests, and an empty stage that already works. Remotion + three.js.",
+  "author": { "name": "Cartoon Stage" },
+  "license": "MIT"
+}
