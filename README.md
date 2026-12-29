@@ -8,8 +8,8 @@ A free skill to make cartoon Shorts with Claude Code.
 
 You need a Mac or Windows computer, the Claude app with a paid plan that includes Claude Code, and [Git](https://git-scm.com/downloads), which is free.
 
-1. In the Claude app, open **Code** and click **+** → **Add plugins**.
-2. Click **Add** → **Add marketplace**, paste this and click **Sync**:
+1. In the Claude app, open **Code** and click **+** → **Plugins** → **Manage plugins**. If you don't see it, click **+** → **Add plugins**.
+2. At the top right, click **Add** → **Add marketplace** → **Add from a repository**. Paste this and click **Sync**:
 
    ```
    https://github.com/cartoon-stage/cartoon-stage-shorts
@@ -35,9 +35,9 @@ If a free program is missing (Node.js, Python or FFmpeg), Claude tells you and a
 - **Windows:** get it from [git-scm.com](https://git-scm.com/downloads/win) and keep the options it suggests.
 - Then quit and reopen the Claude app.
 
-**I don't see those buttons.** They change a little from one version to the next. If clicking + shows **Plugins**, open it and look for **Browse plugins** or **Manage plugins**. The last button may say **Add** instead of Install.
+**I don't see those buttons.** They change a little from one version to the next. Instead of Manage plugins you may see **Browse plugins**. The last button may say **Add** instead of Install.
 
-**It asks me something.** Where from: **Add from a repository**. Where to install it: **Install for me**. It will also remind you to add only marketplaces you trust.
+**It asks me something.** Where to install it: **Install for me**. It will also remind you to add only marketplaces you trust.
 
 **I can't find how to open the folder.** In the new session, under the box where you type, pick the first option in the **Local** group, then **Open folder…** and an empty folder.
 
