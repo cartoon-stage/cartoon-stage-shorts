@@ -1,45 +1,66 @@
 # The prompts
 
-Copy, change what is in [brackets] and paste. One at a time, in this order.
+These are the ones from the video, in the same order. Copy one, change what is in [brackets] to yours, and paste it. Look at the result before you go to the next one.
 
 ## 0. Start
 
+Sets everything up and shows you the empty stage. Tell it your story here.
+
 ```text
-Use the cartoon-stage-shorts skill. Copy its starter into [folder], set
-it up and show me the empty stage. My story is: [who, where, what goes
-wrong, how it ends].
+Use the cartoon-stage-shorts skill. Copy its starter into [an empty
+folder], set it up and show me the empty stage. My story is: [two miners
+and a canary: the bird faints, one laughs, the other wants to run; they
+revive it with a cage that has its own oxygen tank].
 ```
 
 ## 1. Measure your Shorts
 
+Measures the Shorts you like and turns your story into a table, shot by shot.
+
 ```text
-In [folder] there are [number] shorts I like. Look at whole frames and
-measure: how big the characters are, how bright and colorful it is, how
-dark the shadows are, how often something changes and how the camera
-moves. Put it in one table. Then turn my story into templates/SHEET.md,
-one row per shot, with the word each thing happens on. Do not copy their
-characters, sentences or scenes.
+In [my references folder] there are [3] shorts I like. Look at whole
+frames and measure: how big the characters are, how bright and colorful
+it is, how dark the shadows are, how often something changes and how the
+camera moves. Put it in one table. Then turn my story into
+templates/SHEET.md, one row per shot, with the word each thing happens
+on. Do not copy their characters, sentences or scenes.
 ```
 
 ## 2. Build the world
 
+Builds your place, with no characters yet.
+
 ```text
-Build [the place] in world.ts, piece by piece, with small functions. No
-two pieces the same. Show me four stills from the same camera: only
+Build [a mine tunnel] in world.ts, piece by piece, with small functions.
+No two pieces the same. Show me four stills from the same camera: only
 shapes, plain clay, painted, and lit. The light comes from [the lantern
 hanging from the ceiling]. No characters yet.
 ```
 
-## 3. Make the characters
+## 2b. Fix the light
+
+Only if the light looks flat.
 
 ```text
-Design [two characters] in cast.ts. I want to tell them apart by their
-shape alone. [First one: big mustache, sure of himself. Second one:
-shorter, scarf, scared.] Show me both standing, their faces for [calm,
-scared, proud], and one turning around.
+The light looks flat. Before you change anything, put our frame next to
+the reference and tell me what they do that we don't, with numbers. Then
+do that.
+```
+
+## 3. Make the characters
+
+Makes your characters, so you can tell them apart by their shape.
+
+```text
+Design [two miners] in cast.ts. I want to tell them apart by their shape
+alone. [First one: big mustache, sure of himself. Second one: shorter,
+scarf, scared.] Show me both standing, their faces for [calm, scared,
+proud], and one turning around.
 ```
 
 ## 3b. Animate the first shot
+
+Makes the two of them act in the first shot. (The video does not show this one in full.)
 
 ```text
 Now the first shot. [First one] wants [this]. [Second one] wants [that].
@@ -49,6 +70,8 @@ animate it.
 ```
 
 ## 4. One builds, another reviews
+
+One agent builds, and another one, who does not know your reasons, finds the mistakes.
 
 ```text
 Start a second agent. Give it only the render, the sheet and the
@@ -60,6 +83,8 @@ and the last one side by side.
 
 ## 5. Every mistake becomes a check
 
+Turns every mistake into a test, so it does not come back.
+
 ```text
 My note: "[the hand goes through the cage]". Write it in NOTES.md with
 my words and a number. Fix it. Then add a check that would have caught
@@ -68,6 +93,8 @@ and run it on every shot from now on.
 ```
 
 ## 6. Sound and final video
+
+Adds the sounds and makes the finished video. (The video does not show this one in full.)
 
 ```text
 List every sound this short needs and the frame it belongs to. Use only
@@ -96,15 +123,5 @@ If you have no saved Shorts, swap the first three sentences of prompt 1 for this
 I have no reference shorts: use the numbers in
 reference/STYLE_NUMBERS.md.
 ```
-
-If the light looks flat, paste this:
-
-```text
-The light looks flat. Before you change anything, put our frame next to
-the reference and tell me what they do that we don't, with numbers. Then
-do that.
-```
-
-Put the new frame next to the reference. Is it closer than before?
 
 </details>
