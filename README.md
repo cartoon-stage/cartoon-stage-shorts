@@ -8,21 +8,22 @@ A free skill to make cartoon Shorts with Claude Code.
 
 You need a Mac or Windows computer, the Claude app with a paid plan that includes Claude Code, and [Git](https://git-scm.com/downloads), which is free.
 
-1. In the Claude app, open **Code** and click **+** → **Plugins** → **Manage plugins**. If you don't see it, click **+** → **Add plugins**.
-2. At the top right, click **Add** → **Add marketplace** → **Add from a repository**. Paste this and click **Sync**:
+1. In the Claude app, open **Code** and click **+** → **Plugins** → **Manage plugins**.
+2. Click **Add** → **Add marketplace** → **Add from a repository**.
+3. Paste this and click **Sync**:
 
    ```
    https://github.com/cartoon-stage/cartoon-stage-shorts
    ```
 
-3. On **cartoon-stage-shorts**, click **Install**.
-4. Start a new session in an empty folder and paste this, with your story at the end:
+4. On **cartoon-stage-shorts**, click **Install**.
+5. Start a new session in an empty folder and paste this, with your story at the end:
 
    ```
    Use the cartoon-stage-shorts skill. Copy its starter into this folder, set it up and show me the empty stage. My story is: [who, where, what goes wrong, how it ends].
    ```
 
-5. See an empty room with one lamp? It works. Move on to **[the other prompts](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.md)**.
+6. See an empty room with one lamp? It works. Move on to **[the other prompts](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.md)**.
 
 If a free program is missing (Node.js, Python or FFmpeg), Claude tells you and asks before installing it.
 
@@ -35,13 +36,13 @@ If a free program is missing (Node.js, Python or FFmpeg), Claude tells you and a
 - **Windows:** get it from [git-scm.com](https://git-scm.com/downloads/win) and keep the options it suggests.
 - Then quit and reopen the Claude app.
 
-**I don't see those buttons.** They change a little from one version to the next. Instead of Manage plugins you may see **Browse plugins**. The last button may say **Add** instead of Install.
+**I don't see those buttons.** They change a little from one version to the next. If clicking + doesn't show Plugins, look for **Add plugins** or **Browse plugins**. The last button may say **Add** instead of Install.
 
 **It asks me something.** Where to install it: **Install for me**. It will also remind you to add only marketplaces you trust.
 
 **I can't find how to open the folder.** In the new session, under the box where you type, pick the first option in the **Local** group, then **Open folder…** and an empty folder.
 
-**I use the terminal.** Type these two lines inside Claude Code instead of steps 1, 2 and 3:
+**I use the terminal.** Type these two lines inside Claude Code instead of steps 1 to 4:
 
 ```
 /plugin marketplace add https://github.com/cartoon-stage/cartoon-stage-shorts
