@@ -1,34 +1,12 @@
 # Cartoon Stage Shorts
 
-A free Claude Code skill for making cartoon Shorts with nothing but code: flat-looking characters in a lit 3D world. No drawing software. No video generator.
+A free skill to make cartoon Shorts with Claude Code.
 
-### [START HERE: install it and paste the first prompt](#install)
-
-### [Already installed? All the prompts, ready to copy](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.md)
-
-## What you get
-
-- **Every prompt from the video** in one file, ready to copy and paste.
-- **An empty stage** that already works: a room with one lamp. The code that draws the ink outline and paints wood, stone and metal is ready too.
-- **A base puppet, already built:** jointed, gray, no clothes, and a plain face. Later, you swap it for your own.
-- **The rules** on one page, and a list of 19 questions every shot has to answer.
-- **Six ready-made tests**: collisions, camera, movement, frozen characters, ground color, and a side-by-side with your reference.
-- **Three blank sheets**: the table for your Short, the gestures, and your notes.
-
-## Choose the look
-
-- **You have Shorts you like:** save them in a folder. Step 1 measures them. Make sure they have the look you're after, and that they're not just your own old Shorts.
-- **You don't have any:** in prompt 1, swap the first three sentences for this one: "I have no reference shorts: use the numbers in reference/STYLE_NUMBERS.md."
+**[Already installed? Here are the prompts from the video, to copy](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.md)**
 
 ## Install
 
-You need:
-
-- A Mac or Windows computer.
-- The Claude app, with a paid plan that includes Claude Code.
-- [Git](https://git-scm.com/downloads), which is free. You install it once and never have to learn it.
-
-The steps:
+You need a Mac or Windows computer, the Claude app with a paid plan that includes Claude Code, and [Git](https://git-scm.com/downloads), which is free.
 
 1. In the Claude app, open **Code** and click **+** → **Add plugins**.
 2. Click **Add** → **Add marketplace**, paste this and click **Sync**:
@@ -38,10 +16,10 @@ The steps:
    ```
 
 3. On **cartoon-stage-shorts**, click **Install**.
-4. Start a new session in an empty folder and paste this with your story. For [folder], just write "this folder":
+4. Start a new session in an empty folder and paste this, with your story at the end:
 
    ```
-   Use the cartoon-stage-shorts skill. Copy its starter into [folder], set it up and show me the empty stage. My story is: [who, where, what goes wrong, how it ends].
+   Use the cartoon-stage-shorts skill. Copy its starter into this folder, set it up and show me the empty stage. My story is: [who, where, what goes wrong, how it ends].
    ```
 
 5. See an empty room with one lamp? It works. Move on to **[the other prompts](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.md)**.
@@ -74,7 +52,30 @@ If a free program is missing (Node.js, Python or FFmpeg), Claude tells you and a
 
 </details>
 
-## The workflow
+<details>
+<summary><b>What you get</b></summary>
+
+A free Claude Code skill for making cartoon Shorts with nothing but code: flat-looking characters in a lit 3D world. No drawing software. No video generator.
+
+- **Every prompt from the video** in one file, ready to copy and paste.
+- **An empty stage** that already works: a room with one lamp. The code that draws the ink outline and paints wood, stone and metal is ready too.
+- **A base puppet, already built:** jointed, gray, no clothes, and a plain face. Later, you swap it for your own.
+- **The rules** on one page, and a list of 19 questions every shot has to answer.
+- **Six ready-made tests**: collisions, camera, movement, frozen characters, ground color, and a side-by-side with your reference.
+- **Three blank sheets**: the table for your Short, the gestures, and your notes.
+
+</details>
+
+<details>
+<summary><b>Do you have Shorts you like, or none?</b></summary>
+
+- **You have Shorts you like:** save them in a folder. Step 1 measures them. Make sure they have the look you're after, and that they're not just your own old Shorts.
+- **You don't have any:** in prompt 1, swap the first three sentences for this one: "I have no reference shorts: use the numbers in reference/STYLE_NUMBERS.md."
+
+</details>
+
+<details>
+<summary><b>The workflow</b></summary>
 
 | Step | What you do | What you see at the end |
 |---|---|---|
@@ -86,7 +87,10 @@ If a free program is missing (Node.js, Python or FFmpeg), Claude tells you and a
 
 Then come the sound and the full render. Don't paste the next prompt until you're happy with the picture.
 
-## Read this before you start
+</details>
+
+<details>
+<summary><b>Read this before you start</b></summary>
 
 - It's not a magic button. Every shot takes several rounds, and you look at each one.
 - It has no voice, music, sound effects or finished characters.
@@ -96,5 +100,7 @@ Then come the sound and the full render. Don't paste the next prompt until you'r
 - It doesn't promise views or money.
 - Learn how the Shorts you measure are made. Don't copy their characters, lines or scenes.
 - Some names inside the code are in Spanish. You never have to touch them: just ask Claude.
+
+</details>
 
 MIT license, built on another author's open-source project: [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) and [CREDITS.md](CREDITS.md).
