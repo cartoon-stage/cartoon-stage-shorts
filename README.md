@@ -4,6 +4,8 @@ A free Claude Code skill for making cartoon Shorts with nothing but code: flat-l
 
 ### [START HERE: install it and paste the first prompt](#install)
 
+### [Already installed? All the prompts, ready to copy](plugins/cartoon-stage-shorts/skills/cartoon-stage-shorts/PROMPTS.md)
+
 ## What you get
 
 - **Every prompt from the video** in one file, ready to copy and paste.
